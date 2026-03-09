@@ -1,0 +1,58 @@
+.mainContainer{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content:center;
+    align-items: center;
+    padding: 20px;
+}
+
+.mainContainer input {
+    border-radius: 40px;
+    border:1px ridge blue;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.mainContainer button {
+    border-radius: 40px;
+    border:1px ridge blue;
+    font-family: 'Times New Roman', Times, serif;
+    width:150px;
+}
+.cocktail-info{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    border-radius: 15px;
+    width: 350px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #eee
+}
+.multiple-cocktails-info{
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    border-radius: 15px;
+    width: 350px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #eee;
+    gap:20px;
+}
+
+.cocktail-info img {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    border-radius: 10px;
+    margin: 15px 0;
+    object-fit: cover;
+}
